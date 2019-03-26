@@ -5,6 +5,7 @@ Es Dāvis Šļaukstiņš esmu mūsu komanda.
 
 ### Ideja
 Mana ideja ir izveidot hovercraftu kuru var pagaidām vadīt ar pulti, bet vēlāk varētu attīstīt šo projektu un izmantot viņu folkā.
+
 https://www.youtube.com/watch?v=lWHJ9vagiYI
 
 https://www.youtube.com/watch?v=47EEVCEOWBc
