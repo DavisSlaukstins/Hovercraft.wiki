@@ -3,6 +3,16 @@ Es Dāvis Šļaukstiņš esmu mūsu komanda.
  
 <img src="https://github.com/DavisSlaukstins/Adafruit-Motor-Shield-library/blob/patch-1/bildes/fcd8f4d9-a72f-4b7e-9062-5df49e06beba.jpg" width="250" height="200">
 
+Ko es protu ? Es protu strādāt efektīvi un slaivot, ja tas ir nepieciešams.
+
+Ko es esmu gatavs darīt ? Es esmu gatavs ieguldīt visu savu brīvo laiku.
+
+Kā mēs sadalīsim pienākumus ? Es darīšu visu.
+
+Kā mēs novērsīsim "pakaļa deg" un "viss ir slikti" ? Jāizvēlas sev interesējoša tēma un jāstrādā.
+
+Kādi ir mūsu riski/stiprās puses ? Mūsu stipra puse ir komunikācija, risks ir slaivu trūkums, jo es esmu viens.
+
 ### Ideja
 Mana ideja ir izveidot hovercraftu kuru var pagaidām vadīt ar pulti, bet vēlāk varētu attīstīt šo projektu un izmantot viņu folkā.
 
