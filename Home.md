@@ -26,3 +26,6 @@ Sāku izdomāt un plānot nepieciešamo lai projektu veiktu.
 ### Plāns nākošajai nedēļai
 * Izplānot nepieciešamos materiālus projekta veikšanai.
 * Sākt testēt idejas kuras varētu izmantot darba īstenošanai.
+## 4.2.2019
+Šinī nedēļā es savācu visas detaļas. Saliku visu uz breadborda un testēju sākumā viss strādāja, bet beigās nekas vairāk nestrādāja.
+
