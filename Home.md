@@ -30,3 +30,9 @@ Sāku izdomāt un plānot nepieciešamo lai projektu veiktu.
 Šinī nedēļā es savācu visas detaļas. Saliku visu uz breadborda un testēju sākumā viss strādāja, bet beigās nekas vairāk nestrādāja.
 
 <img src="https://github.com/DavisSlaukstins/Adafruit-Motor-Shield-library/blob/patch-1/bildes/4683764f-045f-4829-9418-aab73241e1b4.jpg" width="250" height="200">
+
+<img src="https://github.com/DavisSlaukstins/Adafruit-Motor-Shield-library/blob/patch-1/bildes/a0c46cde-f398-40cc-b547-71aabc8a2ba8.jpg" width="250" height="200">
+
+### Plāns nākošajai nedēļai
+* Salabot visu elektroniku
+* sākt modelēt
