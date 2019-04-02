@@ -29,4 +29,4 @@ Sāku izdomāt un plānot nepieciešamo lai projektu veiktu.
 ## 4.2.2019
 Šinī nedēļā es savācu visas detaļas. Saliku visu uz breadborda un testēju sākumā viss strādāja, bet beigās nekas vairāk nestrādāja.
 
-<img src="blob:https://web.whatsapp.com/4683764f-045f-4829-9418-aab73241e1b4" height="200">" width="250" height="200">
+<img src="https://github.com/DavisSlaukstins/Adafruit-Motor-Shield-library/blob/patch-1/bildes/4683764f-045f-4829-9418-aab73241e1b4.jpg" height="200">" width="250" height="200">
