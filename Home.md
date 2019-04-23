@@ -58,5 +58,9 @@ Sāku izdomāt un plānot nepieciešamo lai projektu veiktu.
 ## 23.04.19.
 Šinī nedēļā es izsfrēzeju plates. Salodēju plates un izlaboju celiņu savienojumus,lai nevada elektrību pa visu plati.
 
+<img src="https://github.com/DavisSlaukstins/Adafruit-Motor-Shield-library/blob/patch-1/bildes/WhatsApp%20Image%202019-04-23%20at%2013.38.26.jpeg" width="250" height="200">
+
+<img src="https://github.com/DavisSlaukstins/Adafruit-Motor-Shield-library/blob/patch-1/bildes/WhatsApp%20Image%202019-04-23%20at%2013.40.24.jpeg" width="250" height="200">
+
 ### Plāns nākošajai nedēļai
 *Izveidot modeli visam howeram
