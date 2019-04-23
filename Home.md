@@ -39,20 +39,20 @@ Sāku izdomāt un plānot nepieciešamo lai projektu veiktu.
 * Salabot visu elektroniku
 * sākt modelēt
 
-##09.04.19.
+## 09.04.19.
 Šinī nedēļā es sapratu kāpēc man nestrādāja elektronika un salaboju to.
 
 ### Plāns nākošajai nedēļai
 * Izveidot plates 
 
-##16.04.19.
+## 16.04.19.
 Šinī nedēļā es izveidoju plates izmantojot aplikāciju eagle.
 
-###Plāns nākošajai nedēļai 
+### Plāns nākošajai nedēļai 
 *Isfrēzēt plates un salodēt tās
 
-##23.04.19.
+## 23.04.19.
 Šinī nedēļā es izsfrēzeju plates. Salodēju plates un izlaboju celiņu savienojumus,lai nevada elektrību pa visu plati.
 
-###Plāns nākošajai nedēļai
+### Plāns nākošajai nedēļai
 *Izveidot modeli visam howeram
