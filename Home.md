@@ -21,11 +21,13 @@ https://www.youtube.com/watch?v=lWHJ9vagiYI
 https://www.youtube.com/watch?v=47EEVCEOWBc
 
 # Nedēļas darbs
+
 ## 3.26.2019
 Sāku izdomāt un plānot nepieciešamo lai projektu veiktu.
 ### Plāns nākošajai nedēļai
 * Izplānot nepieciešamos materiālus projekta veikšanai.
 * Sākt testēt idejas kuras varētu izmantot darba īstenošanai.
+
 ## 4.2.2019
 Šinī nedēļā es savācu visas detaļas. Saliku visu uz breadborda un testēju sākumā viss strādāja, bet beigās nekas vairāk nestrādāja.
 
@@ -36,3 +38,21 @@ Sāku izdomāt un plānot nepieciešamo lai projektu veiktu.
 ### Plāns nākošajai nedēļai
 * Salabot visu elektroniku
 * sākt modelēt
+
+##09.04.19.
+Šinī nedēļā es sapratu kāpēc man nestrādāja elektronika un salaboju to.
+
+### Plāns nākošajai nedēļai
+* Izveidot plates 
+
+##16.04.19.
+Šinī nedēļā es izveidoju plates izmantojot aplikāciju eagle.
+
+###Plāns nākošajai nedēļai 
+*Isfrēzēt plates un salodēt tās
+
+##23.04.19.
+Šinī nedēļā es izsfrēzeju plates. Salodēju plates un izlaboju celiņu savienojumus,lai nevada elektrību pa visu plati.
+
+###Plāns nākošajai nedēļai
+*Izveidot modeli visam howeram
