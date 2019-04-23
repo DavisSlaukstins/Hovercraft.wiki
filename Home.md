@@ -50,7 +50,7 @@ Sāku izdomāt un plānot nepieciešamo lai projektu veiktu.
 
 <img src="https://github.com/DavisSlaukstins/Adafruit-Motor-Shield-library/blob/patch-1/bildes/image.png" width="250" height="200">
 
-
+<img src="https://github.com/DavisSlaukstins/Adafruit-Motor-Shield-library/blob/patch-1/bildes/plate123.png" width="250" height="200">
 
 ### Plāns nākošajai nedēļai 
 *Isfrēzēt plates un salodēt tās
