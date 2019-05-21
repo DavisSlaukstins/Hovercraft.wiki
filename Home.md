@@ -64,3 +64,21 @@ Sāku izdomāt un plānot nepieciešamo lai projektu veiktu.
 
 ### Plāns nākošajai nedēļai
 *Izveidot modeli visam howeram
+
+## 30.04.19
+Šinī nedēļā es izprintēju visu savu hūveri. Kā arī es piedalijos sacensībās Frestyle disciplīnā kur es ieguvu otro vietu.
+
+<img src="https://github.com/DavisSlaukstins/Adafruit-Motor-Shield-library/blob/patch-1/bildes/image.png" width="250" height="200">
+
+### Plāns nākošajai nedēļai
+*izveidot jaunu plati 
+*saprast bluetooth moduli un izmantot to savā dizainā
+*nomainīt propoileri 
+
+## 14.04.19
+Sinī nedēļā es izveidoju jaunu plati kas izmanto bluetooth moduli komunikācijai, tgd hoveri varu kontrolēt ar telefonu. Nomainiju propouleri, tgd vins smuki paceļas. Un piedalijos velvienās sacensībās un dabujo otro vietu frestyla.
+
+## Noslēguma vārdi
+Hoveris vēl nav gatavs folkam, bet viņš itkā brauc. Tālākam inpruvmentam vajadzētu savadaku modeli, ta lai aizmugure nau tik smaga. Vajadzētu vidus propoilera vietā ventilātoru, jo tas nelaiž tik daudz gaisu garām. Vajadzētu atrast kautkādu materiālu kas nelaiž gaisu cauri, ir viegls/plāns, bet izsturīgs, kuru varētu izmantot apakāējam spilvenam.
+
+Probēmas/Atziņas: Nevajag lietot nrf moduļus, labāk vienkarsi bluetoth moduli. Visas komponentes vajag meiģināt novietot hūverim pēc iespējas tuvāk apagšai, lai mazāka iespēja apgāsties un būtu pēc iespējas taisnāks.
