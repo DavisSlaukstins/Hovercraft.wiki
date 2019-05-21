@@ -48,7 +48,7 @@ Sāku izdomāt un plānot nepieciešamo lai projektu veiktu.
 ## 16.04.19.
 Šinī nedēļā es izveidoju plates izmantojot aplikāciju eagle.
 
-<img src="https://github.com/DavisSlaukstins/Adafruit-Motor-Shield-library/blob/patch-1/bildes/image.png" width="250" height="200">
+
 
 <img src="https://github.com/DavisSlaukstins/Adafruit-Motor-Shield-library/blob/patch-1/bildes/plate123.png" width="250" height="200">
 
