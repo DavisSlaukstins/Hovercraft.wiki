@@ -75,7 +75,7 @@ Sāku izdomāt un plānot nepieciešamo lai projektu veiktu.
 *saprast bluetooth moduli un izmantot to savā dizainā
 *nomainīt propoileri 
 
-## 14.04.19
+## 14.05.19
 Sinī nedēļā es izveidoju jaunu plati kas izmanto bluetooth moduli komunikācijai, tgd hoveri varu kontrolēt ar telefonu. Nomainiju propouleri, tgd vins smuki paceļas. Un piedalijos velvienās sacensībās un dabujo otro vietu frestyla.
 
 ## Noslēguma vārdi
